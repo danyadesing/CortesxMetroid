@@ -1,0 +1,150 @@
+/* Generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a; /* Fondo oscuro (Metroid) */
+    color: #f0f0f0; /* Texto claro */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #2c2c2c; /* Contenedor más claro */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(39, 218, 7, 0.4); /* Sombra roja de energía */
+}
+
+/* Encabezado/Hero */
+.hero {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #0d0d0d;
+    border-bottom: 5px solid #48cb1c;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    color: #48cb1c; /* Color cian (visor de Samus) */
+    font-size: 2.5em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #cccccc;
+    font-size: 1.1em;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo-cortes, .logo-metroid {
+    max-height: 50px; /* Ajusta según tus imágenes reales */
+    margin: 0 15px;
+}
+
+.cross-icon {
+    font-size: 2em;
+    color: #48cb1c; /* Rojo */
+    font-weight: bold;
+}
+
+/* Formulario */
+form h2 {
+    color: #48cb1c;
+    border-bottom: 2px solid #48cb1c;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #48cb1c;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background-color: #383838;
+    color: #f0f0f0;
+    box-sizing: border-box; /* Importante para el padding */
+}
+
+/* Checkbox (Términos) */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.checkbox-group label a {
+    color: #48cb1c;
+    text-decoration: none;
+}
+
+.checkbox-group label a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de Enviar */
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #48cb1c; /* Rojo principal */
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.submit-button:hover {
+    background-color: #92cc00;
+    transform: translateY(-2px);
+}
+
+/* Sección de Reglas */
+.rules-section {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 5px;
+    border-left: 5px solid #ffffff;
+}
+
+.rules-section h3 {
+    color: #48cb1c;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.8em;
+}
